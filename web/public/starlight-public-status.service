@@ -1,0 +1,17 @@
+[Unit]
+Description=Starlight Status public workspace API
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /opt/starlight-public-status/server.py
+DynamicUser=yes
+StateDirectory=starlight-public-status
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

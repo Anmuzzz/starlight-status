@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Starlight Status</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header><a class="brand" href="./"><span>✦</span> Starlight Status</a><button id="theme" aria-label="Сменить тему">◐</button></header>
+<main><p class="eyebrow">Мониторинг инфраструктуры</p><h1>Твои серверы</h1><p class="sub">Подключай свои Linux-серверы и следи за метриками в личном пространстве.</p>
+<section id="welcome" class="panel"><h2>Личное пространство</h2><p class="sub">Создай пространство или восстанови его из сохранённого файла. Доступ к метрикам даёт только ключ пространства.</p>
+<div class="actions"><button class="primary" id="create">Создать пространство</button><button id="restore">Восстановить</button><input type="file" id="file" accept=".json,application/json" hidden></div></section>
+<section id="workspace" hidden>
+<div class="actions"><button id="backup">Сохранить ключи</button><button id="switch">Сменить пространство</button></div>
+<section class="panel"><h2>Подключить сервер</h2><p class="sub">Выполни команду на Linux-сервере с Python 3. Агент отправляет CPU, RAM, диск и аптайм каждую минуту. Ключ даёт право отправлять метрики в это пространство.</p>
+<pre id="command"></pre><button class="primary" id="copy">Скопировать команду</button></section>
+<section class="panel"><div class="heading"><h2>Серверы</h2><button id="refresh">Обновить</button></div><p id="notice" class="sub" aria-live="polite"></p><div id="hosts"></div></section>
+</section><p id="error" role="alert"></p></main><footer>✦ Starlight Status</footer></body></html>
