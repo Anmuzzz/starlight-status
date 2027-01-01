@@ -88,7 +88,7 @@ public class Monitor extends JobService {
           }
 
           public String getKnownHostsRepositoryID() {
-            return "Pulse";
+            return "Starlight Status";
           }
 
           public void add(HostKey k, UserInfo u) {}
