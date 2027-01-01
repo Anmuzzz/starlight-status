@@ -1,11 +1,11 @@
 # Starlight Status
 
-Мониторинг Linux-серверов для Windows и Android и веб-панель состояния VPS.
+Linux server monitoring for Windows and Android, with a VPS status dashboard on the web.
 
-- `windows/` — клиент SSH и SFTP на Python и Qt.
-- `android/` — Android-клиент на Java.
-- `web/` — сборщик локальных метрик, история SQLite и интерфейс MD3.
+- `windows/` — SSH and SFTP client built with Python and Qt.
+- `android/` — Android client built with Java.
+- `web/` — local metrics collector, SQLite history and MD3 interface.
 
-Инструкции по сборке клиентов находятся в их каталогах. Веб-сборщик запускается командой `python3 collector.py`, слушает только 127.0.0.1:8790. Для публикации подключите статические файлы и `/metrics` через HTTPS-прокси с авторизацией. Сервис systemd в `web/` рассчитан на `/opt/starlight-status/collector.py`.
+Client build instructions are available in their respective directories. Run the web collector with `python3 collector.py`. It listens only on 127.0.0.1:8790. To publish it, serve the static files and `/metrics` through an authenticated HTTPS proxy. The systemd service in `web/` expects the collector at `/opt/starlight-status/collector.py`.
 
-Веб-панель показывает метрики машины, на которой запущен сборщик. SSH-подключения и SFTP доступны в настольном и мобильном клиентах.
+The web dashboard displays metrics for the machine running the collector. SSH connections and SFTP are available in the desktop and mobile clients.
