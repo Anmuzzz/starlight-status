@@ -17,7 +17,7 @@ function chart(){
 }
 async function refresh(){
  try{
-  const response=await fetch('/metrics',{cache:'no-store'});if(!response.ok)throw Error();
+  const response=await fetch('metrics',{cache:'no-store'});if(!response.ok)throw Error();
   const data=await response.json();samples=data.samples;const s=samples.at(-1);if(!s||Date.now()/1000-s.time>180)throw Error();
   $('host').textContent=data.host;
   for(const k of ['cpu','memory','disk']){$(k).textContent=s[k]+'%';$(k+'-bar').value=s[k]}
