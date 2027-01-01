@@ -13,3 +13,9 @@ Create a workspace and copy the command shown in the dashboard to the server. Th
 - Set `STATE_DIRECTORY` to a writable directory for SQLite storage. The systemd unit expects the server script at `/opt/starlight-public-status/server.py`.
 
 The dashboard has no account recovery service. Keep the workspace backup private and safe. The server retains up to 24 hours of metrics.
+
+## Statistics
+
+The dashboard shows the last reported uptime, estimated boot time, observed reboot count, recent reboot events and a 24-hour resource chart. Coverage estimates the share of time covered by reports, allowing 90 seconds per report. It does not measure outages that occurred before the agent was installed. Reboot events are retained for 30 days.
+
+Download and restart the agent to enable boot-ID reporting. Older agents continue to work using estimated boot times.
